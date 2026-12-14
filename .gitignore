@@ -1,0 +1,17 @@
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# System files
+.DS_Store
+
+# Editor settings
+.vscode/
