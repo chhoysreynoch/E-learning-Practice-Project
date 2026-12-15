@@ -15,4 +15,8 @@ A static website project for an online learning platform, built with HTML and CS
 
 ## Getting started
 
+## Navigation Navbar
+
+- Have list of navbar item and title with logo
+
 Open `index.html` in a web browser to view the project. No build step is currently configured.

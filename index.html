@@ -5,8 +5,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/styles/index.css">
 </head>
 <body>
-    <h1>This is Home Page</h1>
+
+    <!-- Navbar -->
+    <header class="flex justify-between items-center m-12 p-4 gap-4 border border-gray-200 bg-[#52d1dc] ">
+        <section class="flex items-center gap-4">
+            <img src="/assets/E-learning-Logo.png" width="70" height="70" alt="Logo Website" />
+            <h1 class="text-lg font-bold">E-Learning Website</h1>
+        </section>
+        <nav>
+            <ul class="flex gap-6 text-lg">
+                <li>
+                    <a href="#" class="hover:text-white transition duration-300 ease-in-out cursor-pointer">Home</a>
+                </li>
+                <li>
+                    <a href="/pages/course.html" class="hover:text-white transition duration-300 ease-in-out cursor-pointer">Courses</a>
+                </li>
+                <li>
+                    <a href="/pages/about.html" class="hover:text-white transition  duration-300 ease-in-out cursor-pointer">About</a>
+                </li>
+                <li>
+                    <a href="/pages/contact.html" class="hover:text-white transition duration-300 ease-in-out cursor-pointer">Contact</a>
+                <li>
+                    <a href="/" class="hover:text-white transition duration-300 ease-in-out cursor-pointer">Sign Up</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="flex flex-row items-center gap-8 p-16">
+        <article class="flex flex-col gap-12">
+            <h2 class="text-3xl text-[#52d1dc] font-bold">Welcome to Our E-Learning Platform</h2>
+            <p>Discover a world of knowledge and skills with our comprehensive online courses</p>
+            <span class="flex gap-6">
+                <button class="bg-[#52d1dc] text-white py-2 px-4 rounded-md hover:bg-white hover:text-[#52d1dc] hover:border-2 hover:border-[#52d1dc] cursor-pointer transition duration-400 ease-in-out">Browse Courses</button>
+                <button class="border border-[#52d1dc] border-2 text-black py-2 px-4 rounded-md hover:bg-[#52d1dc] hover:text-white cursor-pointer transition duration-400 ease-in-out">Enroll Now!</button>
+            </span>
+        </article>
+        <aside>
+            <img src="/assets/Hero_Image.png" alt="Learning Image" width="800" height="800" />
+        </aside>
+    </section>
 </body>
 </html>
