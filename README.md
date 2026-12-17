@@ -19,4 +19,16 @@ A static website project for an online learning platform, built with HTML and CS
 
 - Have list of navbar item and title with logo
 
+## List Card of courses
+
+- Have list of card to show course available in this website
+
+## Testimonial Section Card 
+
+- Have card to show of user's feedback
+
+## Footer
+
+- Show website information
+
 Open `index.html` in a web browser to view the project. No build step is currently configured.

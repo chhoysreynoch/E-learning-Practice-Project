@@ -10,9 +10,9 @@
 <body>
 
     <!-- Navbar -->
-    <header class="flex justify-between items-center m-12 p-4 gap-4 border border-gray-200 bg-[#52d1dc] ">
+    <header class="flex sticky justify-between items-center p-4 gap-4 border border-gray-200 bg-[#52d1dc] ">
         <section class="flex items-center gap-4">
-            <img src="/assets/E-learning-Logo.png" width="70" height="70" alt="Logo Website" />
+            <img src="/assets/Logo/E-learning-Logo.png" width="70" height="70" alt="Logo Website" />
             <h1 class="text-lg font-bold">E-Learning Website</h1>
         </section>
         <nav>
@@ -35,18 +35,125 @@
         </nav>
     </header>
 
-    <section class="flex flex-row items-center gap-8 p-16">
+    <!-- Hero Section -->
+    <section class="flex justify-between items-center gap-8 p-18">
         <article class="flex flex-col gap-12">
             <h2 class="text-3xl text-[#52d1dc] font-bold">Welcome to Our E-Learning Platform</h2>
             <p>Discover a world of knowledge and skills with our comprehensive online courses</p>
             <span class="flex gap-6">
-                <button class="bg-[#52d1dc] text-white py-2 px-4 rounded-md hover:bg-white hover:text-[#52d1dc] hover:border-2 hover:border-[#52d1dc] cursor-pointer transition duration-400 ease-in-out">Browse Courses</button>
-                <button class="border border-[#52d1dc] border-2 text-black py-2 px-4 rounded-md hover:bg-[#52d1dc] hover:text-white cursor-pointer transition duration-400 ease-in-out">Enroll Now!</button>
+                <button class="bg-[#52d1dc] border-2 text-white py-2 px-4 rounded-md hover:bg-white hover:text-[#52d1dc] hover:border-2 hover:border-[#52d1dc] cursor-pointer transition duration-400 ease-in-out">Browse Courses</button>
+                <button class="border-[#52d1dc] border-2 text-black py-2 px-4 rounded-md hover:bg-[#52d1dc] hover:text-white cursor-pointer transition duration-400 ease-in-out">Enroll Now!</button>
             </span>
         </article>
         <aside>
-            <img src="/assets/Hero_Image.png" alt="Learning Image" width="800" height="800" />
+            <img src="/assets/Logo/Hero_Image.png" alt="Learning Image" width="700" height="700" />
         </aside>
     </section>
+
+    <!-- Course Cards -->
+    <h1 class="text-2xl text-center font-semibold underline m-10">Available Course</h1>
+    <section class="flex justify-center gap-4">
+        <main class="flex flex-col justify-center items-center border border-gray-200 p-6 ">
+            <img src="/assets/course_image/html-5.jpg" alt="Course Cards" width="200" height="200"/>
+            <h1 class="font-semibold text-lg mt-5  ">HTML Course</h1>
+            <p>HTML Library for beginner</p>
+            <span class="text-white w-20 bg-[#52d1dc] border-2 px-6 py-2 rounded-md mt-6 hover:bg-white hover:bg-white hover:text-[#52d1dc] hover:border-2 hover:border-[#52d1dc] cursor-pointer transition duration-400 ease-in-out">Free</span>
+        </main>
+        <main class="flex flex-col justify-center items-center border border-gray-200 p-6 ">
+            <img src="/assets/course_image/CSS.jpg" alt="Course Cards" width="200" height="200"/>
+            <h1 class="font-semibold text-lg mt-5  ">CSS Course</h1>
+            <p>CSS Library for beginner</p>
+            <span class="text-white w-20 bg-[#52d1dc] border-2 px-6 py-2 rounded-md mt-6 hover:bg-white hover:bg-white hover:text-[#52d1dc] hover:border-2 hover:border-[#52d1dc] cursor-pointer transition duration-400 ease-in-out">Free</span>
+        </main>
+        <main class="flex flex-col justify-center items-center border border-gray-200 p-6 ">
+            <img src="/assets/course_image/JS.jpg" alt="Course Cards" width="200" height="200"/>
+            <h1 class="font-semibold text-lg mt-5  ">JavaScript Course</h1>
+            <p>JavaScript Library for beginner</p>
+            <span class="text-white w-20 bg-[#52d1dc] border-2 px-6 py-2 rounded-md mt-6 hover:bg-white hover:bg-white hover:text-[#52d1dc] hover:border-2 hover:border-[#52d1dc] cursor-pointer transition duration-400 ease-in-out">Free</span>
+        </main>
+        <main class="flex flex-col justify-center items-center border border-gray-200 p-6 ">
+            <img src="/assets/course_image/Git.jpg" alt="Course Cards" width="200" height="200"/>
+            <h1 class="font-semibold text-lg mt-5  ">Git/Github Course</h1>
+            <p>Git/Github Library for beginner</p>
+            <span class="text-white w-20 bg-[#52d1dc] border-2 px-6 py-2 rounded-md mt-6 hover:bg-white hover:bg-white hover:text-[#52d1dc] hover:border-2 hover:border-[#52d1dc] cursor-pointer transition duration-400 ease-in-out">Free</span>
+        </main>
+
+    </section>
+
+    <!-- Testimonial Section -->
+    <h1 class="text-2xl text-center font-semibold underline m-10">Testimonial</h1>
+    <section class="flex gap-4 px-8 justify-center p-8">
+        <main class="flex flex-col gap-6 border border-gray-100 p-8">
+            <aside>
+                <article class="flex gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>  
+                </article>
+                <p class="mt-2">I am really like this website so much</p>
+            </aside>
+            <aside class="flex gap-4">
+                <div>
+                    <img src="/assets/profile/pic_girl.jpg" alt="Bill Gate" width="70" height="70" class="rounded-full">
+                </div>
+                <div class="">
+                    <h1 class="font-semibold text-lg">Chhoy Sreynoch</h1>
+                    <p class="text-sm">Web Desginer</p>
+                </div>
+            </aside>
+        </main>
+         <main class="flex flex-col gap-6 border border-gray-100 p-8">
+            <aside>
+                <article class="flex gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>  
+                </article>
+                <p class="mt-2">I am really like this website so much</p>
+            </aside>
+            <aside class="flex gap-4">
+                <div>
+                    <img src="/assets/profile/ParkDaeun.jpg" alt="Bill Gate" width="65" height="65" class="rounded-full">
+                </div>
+                <div class="">
+                    <h1 class="font-semibold text-lg">Park Da-eun</h1>
+                    <p class="text-sm">UX/UI Desginer</p>
+                </div>
+            </aside>
+        </main>
+         <main class="flex flex-col gap-6 border border-gray-100 p-8">
+            <aside>
+                <article class="flex gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 -0.5 41 41"><!-- Icon from Stickies color icons by Streamline - https://creativecommons.org/licenses/by/4.0/ --><g fill="none"><path fill="#ffe236"  d="M38.24 13.84a25.6 25.6 0 0 0-6.13-2a33 33 0 0 0-4.83-.59a29.4 29.4 0 0 0-2-4.11a25.8 25.8 0 0 0-3.75-5.24a2.47 2.47 0 0 0-3.38 0a26.2 26.2 0 0 0-3.75 5.28a35 35 0 0 0-1.94 4.13a29 29 0 0 0-4.56.61a26.2 26.2 0 0 0-6.14 1.95a2.49 2.49 0 0 0-1 3.22a26 26 0 0 0 3.81 5.19a36 36 0 0 0 3.38 3.17A29.3 29.3 0 0 0 7 30.3a26 26 0 0 0 0 6.43a2.48 2.48 0 0 0 2.74 2a26 26 0 0 0 6.11-2a37 37 0 0 0 4-2.22a35 35 0 0 0 4 2.22a26 26 0 0 0 6.11 2a2.48 2.48 0 0 0 2.74-2a26 26 0 0 0 0-6.43a30 30 0 0 0-.86-4.65a28 28 0 0 0 3.63-3.41a26.6 26.6 0 0 0 3.82-5.19a2.47 2.47 0 0 0-1.05-3.21Z"/><path stroke="#fff" stroke-linecap="round" d="M21.52 5.84A26 26 0 0 1 24 10.11"/></g></svg>  
+                </article>
+                <p class="mt-2">I am really like this website so much</p>
+            </aside>
+            <aside class="flex gap-4">
+                <div>
+                    <img src="/assets/profile/sokpratika.jpg" alt="Bill Gate" width="70" height="70" class="rounded-full">
+                </div>
+                <div class="">
+                    <h1 class="font-semibold text-lg">Sok Pratika</h1>
+                    <p class="text-sm">Full Stack Developer</p>
+                </div>
+            </aside>
+        </main>
+        
+        
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="flex bottom-0 left-0 justify-between px-8 py-4 bg-[#52d1dc]">
+        <h1>E-learning Website</h1>
+        <p>2026 Copyright - All Right Reserved</p>
+    </footer>
 </body>
 </html>
